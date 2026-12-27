@@ -4,7 +4,7 @@ Tasarım Panelim, tasarım bilmeyen birinin de afiş, duyuru, sosyal medya görs
 
 Türkçedir, internet olmadan çalışır ve fotoğrafların bilgisayarından çıkmaz.
 
-**[Windows için indir](https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.0/Tasarim-Panelim-Kurulum.exe)** · Windows 10 ve 11, 64 bit · yaklaşık 550 MB
+**[Windows için indir](https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.1/Tasarim-Panelim-Kurulum.exe)** · Windows 10 ve 11, 64 bit · yaklaşık 550 MB
 
 ![Tasarım Panelim penceresinde bir belgesel afişi düzenleniyor](gorseller/1-program.jpg)
 
@@ -58,10 +58,10 @@ Bilgisayarında Adobe Photoshop varsa görüntüyü iki program arasında aktara
 
 ## Kurulum
 
-1. [Kurulum dosyasını indir](https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.0/Tasarim-Panelim-Kurulum.exe) ve çalıştır.
+1. [Kurulum dosyasını indir](https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.1/Tasarim-Panelim-Kurulum.exe) ve çalıştır.
 2. Windows "bilgisayarınızı korudu" uyarısı gösterebilir. Program ücretli bir imza sertifikası taşımadığı için çıkar. Dosyayı bu sayfadan indirdiysen **Ek bilgi › Yine de çalıştır** ile devam edebilirsin.
 
-Kurmadan kullanmak için [taşınabilir sürümü](https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.0/Tasarim-Panelim-Tasinabilir.exe) indir.
+Kurmadan kullanmak için [taşınabilir sürümü](https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.1/Tasarim-Panelim-Tasinabilir.exe) indir.
 
 Yeni sürüm çıkınca program içinde haber verir: **İndir**, sonra **Yeniden başlat**. Güncellemeler imzalıdır, imzası tutmayan dosya açılmaz.
 
