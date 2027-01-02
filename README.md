@@ -10,7 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="#hazır-tasarımla-başla">Şablonlar</a> · <a href="#aynı-görsele-bambaşka-bir-hava-ver">Efektler</a> · <a href="#hareket-kat">Animasyon</a> · <a href="#kurulum">Kurulum</a> · <a href="#gizlilik">Gizlilik</a> · <a href="#destek">Destek</a> · <a href="https://github.com/tunahanlab/tasarim-panelim/releases">Sürümler</a>
+  <a href="#hazır-tasarımla-başla"><img src="gorseller/dugme/sablonlar.svg" height="38" alt="Şablonlar"></a>&nbsp;
+  <a href="#aynı-görsele-bambaşka-bir-hava-ver"><img src="gorseller/dugme/efektler.svg" height="38" alt="Efektler"></a>&nbsp;
+  <a href="#hareket-kat"><img src="gorseller/dugme/animasyon.svg" height="38" alt="Animasyon"></a>&nbsp;
+  <a href="#kurulum"><img src="gorseller/dugme/kurulum.svg" height="38" alt="Kurulum"></a>&nbsp;
+  <a href="#destek"><img src="gorseller/dugme/destek.svg" height="38" alt="Destek"></a>&nbsp;
+  <a href="https://github.com/tunahanlab/tasarim-panelim/releases"><img src="gorseller/dugme/surumler.svg" height="38" alt="Sürümler"></a>
 </p>
 
 ---
