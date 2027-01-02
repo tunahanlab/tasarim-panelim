@@ -1,0 +1,26 @@
+name: Hata bildir
+description: Çalışmayan ya da beklenmedik davranan bir şey
+body:
+  - type: markdown
+    attributes:
+      value: Burası herkese açıktır. Şifre, IP adresi, e-posta ve gerçek adını yazma; ekran görüntüsünde varsa kapat.
+  - type: input
+    id: surum
+    attributes:
+      label: Tasarım Panelim sürümü
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: textarea
+    id: olay
+    attributes:
+      label: Ne oldu?
+      description: Ne yaptığını, ne beklediğini ve ne olduğunu kısaca yaz.
+    validations:
+      required: true
