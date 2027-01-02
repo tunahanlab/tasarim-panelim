@@ -1,20 +1,12 @@
 <p align="center"><a href="https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.1/Tasarim-Panelim-Kurulum.exe"><img src="gorseller/kapak.jpg" alt="Tasarım Panelim: afiş, davetiye ve kısa video hazırlamak için Türkçe tasarım programı"></a></p>
 
-<h1 align="center">Tasarım Panelim</h1>
-
 <p align="center">
-  Afiş, davetiye, sosyal medya görseli ve kısa video hazırlamak için Türkçe tasarım programı.<br>
+  <b>Afiş, davetiye, sosyal medya görseli ve kısa video hazırlamak için Türkçe tasarım programı.</b><br>
   İnternet olmadan çalışır, fotoğrafların bilgisayarından çıkmaz.
 </p>
 
 <p align="center">
-  <a href="https://github.com/tunahanlab/tasarim-panelim/releases/latest"><img src="https://img.shields.io/github/v/release/tunahanlab/tasarim-panelim?style=flat-square&label=s%C3%BCr%C3%BCm&color=0071E3" alt="Son sürüm"></a>
-  <img src="https://img.shields.io/badge/Windows-10_ve_11-5b6675?style=flat-square" alt="Windows 10 ve 11">
-  <img src="https://img.shields.io/badge/dil-Türkçe-5b6675?style=flat-square" alt="Dil: Türkçe">
-</p>
-
-<p align="center">
-  <b><a href="https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.1/Tasarim-Panelim-Kurulum.exe">Windows için indir</a></b> · 64 bit · yaklaşık 550 MB
+  <a href="https://github.com/tunahanlab/tasarim-panelim/releases/download/v2.6.1/Tasarim-Panelim-Kurulum.exe"><img src="gorseller/indir.svg" width="380" alt="Windows için indir"></a>
 </p>
 
 <p align="center">
@@ -24,16 +16,6 @@
 ---
 
 Tasarım bilmeyen biri de kullanabilsin diye yapıldı: hazır bir tasarımı aç, yazısını ve fotoğrafını değiştir, kaydet. Baştan çizmek isteyenler için katmanlı, tam bir düzenleme programı da içinde.
-
-| İçinde ne var? | |
-|---|---|
-| Dolu şablon | 118 |
-| Hareketli şablon | 24 |
-| Efekt | 411 |
-| Hazır görünüm | 133 |
-| Katman ve yazı stili | 192 |
-| Şekil | 367 |
-| Doku ve zemin | 109 |
 
 ## Hazır tasarımla başla
 
@@ -80,10 +62,8 @@ Tasarımını kısa bir videoya çevir. Yazılar harf harf gelir, şekiller kaya
 - **Düzeltme:** klon damgası, iyileştirme fırçası, perspektif, eğriler, düzeyler, LUT
 - **Birleştirme:** panorama, HDR ve odak birleştirme
 
-| | Dosya türleri |
-|---|---|
-| **Açar** | JPG, PNG, WebP, GIF, SVG, PSD, kamera RAW, MP4, MOV, WebM |
-| **Kaydeder** | PNG, PSD, SVG, PDF, CMYK TIFF, MP4, GIF, WebP |
+**Açtığı dosyalar:** JPG, PNG, WebP, GIF, SVG, PSD, kamera RAW, MP4, MOV, WebM<br>
+**Kaydettiği dosyalar:** PNG, PSD, SVG, PDF, CMYK TIFF, MP4, GIF, WebP
 
 Bilgisayarında Adobe Photoshop varsa görüntüyü iki program arasında aktaran bir bağlantı da var. Bu bölüm deneyseldir, gerçek Photoshop ile henüz denenmedi.
 
