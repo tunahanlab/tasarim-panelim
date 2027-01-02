@@ -89,8 +89,6 @@ Hesap, reklam ve izleme yoktur. Program internete yalnızca GitHub'da yeni sür�
 
 Sorun bildirmek ya da öneride bulunmak için [Issues](https://github.com/tunahanlab/tasarim-panelim/issues/new/choose) bölümünü kullan. Programın sürümünü ve ne yaptığında olduğunu yazman yeterli.
 
-Bu depo programın tanıtım ve indirme sayfasıdır, kaynak kod burada yer almaz.
-
 ## Kullanılan açık kaynak parçalar
 
 [Electron](https://www.electronjs.org) (MIT) · [ONNX Runtime](https://onnxruntime.ai) (MIT) · [BiRefNet Lite](https://github.com/ZhengPeng7/BiRefNet) (MIT) · [LaMa](https://github.com/advimman/lama) (Apache-2.0) · [Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN) (BSD-3-Clause) · [Depth Anything V2 Small](https://github.com/DepthAnything/Depth-Anything-V2) (Apache-2.0) · [LibRaw](https://www.libraw.org) ve [wlibraw](https://gitlab.com/wasmedia/wlibraw) (LGPL-2.1)
